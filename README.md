@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BYD Company Ltd. is a Chinese multinational manufacturing conglomerate headquartered in Shenzhen, founded in 1995 by Wang Chuanfu and publicly listed in Hong Kong (1211) and Shenzhen (002594). Originally a rechargeable-battery maker, BYD has grown into one of the world's largest producers of new-energy vehicles (battery-electric and plug-in hybrid cars, buses, and trucks), power batteries (including the Blade Battery), consumer and automotive electronics, rail transit systems (SkyRail/SkyShuttle), forklifts, and solar and energy-storage products. It was surfaced as a portfolio company of hongshan and added to the API Evangelist network for enrichment; BYD is a hardware and manufacturing company and does not publish a public developer or API program.
+BYD Company Ltd. is a Chinese multinational manufacturing conglomerate headquartered in Shenzhen, founded in 1995 by Wang Chuanfu and publicly listed in Hong Kong (1211) and Shenzhen (002594). Originally a rechargeable-battery maker, BYD has grown into one of the world's largest producers of new-energy vehicles (battery-electric and plug-in hybrid cars, buses, and trucks), power batteries (including the Blade Battery), consumer and automotive electronics, rail transit systems (SkyRail/SkyShuttle), forklifts, and solar and energy-storage products. It was surfaced as a portfolio company of HSG and added to the API Evangelist network for enrichment; BYD is a hardware and manufacturing company and does not publish a public developer or API program.
 
 **Areas:** Company · Technology · Electric Vehicles · Automotive · Batteries · Energy Storage · Electronics · Manufacturing · Rail Transit
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Byd Domain Security](https://apis.io/security/byd/byd-domain-security/)
+- [BYD Domain Security](https://apis.io/security/byd/byd-domain-security/)
 
 ## Where to find this API
 
@@ -91,7 +91,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 6.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 5.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -100,7 +100,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 10.5 |
+| Access clarity | 8.5 |
 
 **Agent readiness 0.0** — human-only
 
@@ -125,8 +125,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 8.2** — Energy & Utilities
+**Regulatory alignment 3.3** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/byd/](https://apis.io/providers/byd/).
 
